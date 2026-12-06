@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T19:59:23.612Z",
+  "generatedAt": "2026-12-06T06:17:19.429Z",
   "categories": [
     {
       "id": "media",
@@ -7,7 +7,7 @@
       "zhName": "媒体头条",
       "description": "Broad-reach media coverage around AI, neuroscience, life science and technology",
       "zhDescription": "AI / 神经科学 / 生命科学 / 技术主流媒体报道",
-      "updatedAt": 1796500739653,
+      "updatedAt": 1796537822842,
       "items": [
         {
           "title": "抓取失败：TechCrunch",
@@ -16,6 +16,20 @@
           "link": "https://techcrunch.com/category/artificial-intelligence/feed/",
           "rawSummary": "",
           "summary": "无法获取 https://techcrunch.com/category/artificial-intelligence/feed/（Status code 403）",
+          "publishedAt": "",
+          "ts": 0,
+          "error": true,
+          "tags": [
+            "抓取异常"
+          ]
+        },
+        {
+          "title": "抓取失败：Popular Science",
+          "titleZh": "抓取失败：Popular Science",
+          "source": "Popular Science",
+          "link": "https://www.popsci.com/feed/",
+          "rawSummary": "",
+          "summary": "无法获取 https://www.popsci.com/feed/（Status code 403）",
           "publishedAt": "",
           "ts": 0,
           "error": true,
@@ -31,29 +45,91 @@
       "zhName": "研究速递",
       "description": "Research-heavy updates from journals, labs, and arXiv",
       "zhDescription": "科研导向更新（含 arXiv）",
-      "updatedAt": 1796500751932,
+      "updatedAt": 1796537832362,
       "items": [
         {
-          "title": "Achievements – 台灣大學人工智慧技術暨全幅健康照護聯合研究中心(AINTU)",
-          "titleZh": "Achievements – 台灣大學人工智慧技術暨全幅健康照護聯合研究中心",
-          "source": "aintu.org",
-          "link": "https://aintu.org/en/achievements",
-          "rawSummary": "PHONE： +886-2-3366-9558 ADDRESS：No. 1, Sec. 4, Roosevelt Rd., Taipei 10617, Taiwan Room 602 South Hall, Tseng Jiang Hall, National Taiwan University E-mail： aintu@ntu.edu.tw TESTTTTT 響應式網頁設計 ,&nbsp; 品牌設計 ,&nbsp; LOGO設計 ,&nbsp; 響應式網頁設計 ,&nbsp; CIS企業識別設計 ,&nbsp; 網頁設計 ,&nbsp; 網站設計 ,&nbsp; 公司網頁設計 ,&nbsp; 公司官網設計 官方網站設計 ,&nbsp; 設計品牌 ,&nbsp; 台北品牌設計 ,&nbsp; 台南品牌設計 ,&nbsp; 品牌設計 ,&nbsp; LOGO設計 ,&nbsp; 台北LOGO設計 ,&nbsp; 台南LOGO設計 ,&nbsp; 名片設計 ,&nbsp; 台北名片設計 ,&nbsp; 台南名片設計 ,&nbsp; CIS企業識別設計 ,&nbsp; 設計LOGO ,&nbsp; 台北設計LOGO ,&nbsp; 台南設計LOGO ,&nbsp; 視覺設計 ,&nbsp; 網頁設計 ,&nbsp; 台北網頁設計 ,&nbsp; 台中網頁設計 ,&nbsp; 台南網頁設計 ,&nbsp; 高雄網頁設計 ,&nbsp; 網站設計 ,&nbsp; 台北網站設計 ,&nbsp; 台中網站設計 ,&nbsp; 台南網站設計 ,&nbsp; 高雄網站設計 ,&nbsp; 官網設計 ,&nbsp; 台北官網設計 ,&nbsp; 台中官網設計 ,&nbsp; 台南官網設計 ,&nbsp; 高雄官網設計 ,&nbsp; 公司官網設計 ,&nbsp; 形象官網設計 ,&nbsp; 產品官網設計 ,&nbsp; 響應式網頁設計 ,&nbsp; 響應式網站設計 ,&nbsp; 公司網頁設計 ,&nbsp; 教會網站設計設計 ,&nbsp; 設計品牌 ,&nbsp; 台北品牌設計 ,&nbsp; 台南品牌設計 ,&nbsp; 品牌設計 ,&nbsp; LOGO設計 ,&nbsp; 台北LOGO設計 ,&nbsp; 台南LOGO設計 ,&nbsp; 名片設計 ,&nbsp; 台北名片設計 ,&nbsp; 台南名片設計 ,&nbsp; CIS企業識別設計 ,&nbsp; 設計LOGO ,&nbsp; 台北設計LOGO ,&nbsp; 台南設計LOGO ,&nbsp; 視覺設計 ,&nbsp; 網頁設計 ,&nbsp; 台北網頁設計 ,&nbsp; 台中網頁設計 ,&nbsp; 台南網頁設計 ,&nbsp; 高雄網頁設計 ,&nbsp; 網站設計 ,&nbsp; 台北網站設計 ,&nbsp; 台中網站設計 ,&nbsp; 台南網站設計 ,&nbsp; 高雄網站設計 ,&nbsp; 官網設計 ,&nbsp; 台北官網設計 ,&nbsp; 台中官網設計 ,&nbsp; 台南官網設計 ,&nbsp; 高雄官網設計 ,&nbsp; 公司官網設計 ,&nbsp; 形象官網設計 ,&nbsp; 產品官網設計 ,&nbsp; 響應式網頁設計 ,&nbsp; 響應式網站設計 ,&nbsp; 公司網頁設計 ,&nbsp; 教會網站設計設計 ,&nbsp; 室內精油 ,&nbsp; 室內香氛 ,&nbsp; 居家香氛 ,&nbsp; 房間香氛 ,&nbsp; 空間香氛 ,&nbsp; 香氛蠟燭 ,&nbsp; 香氛精油 ,&nbsp; 居家香精 ,&nbsp; 精油香氛 ,&nbsp; 居家香氛擴香 ,&nbsp; 香氛蠟燭推薦 ,&nbsp; 房間香氛推薦 ,&nbsp; 香氛品牌推薦 ,&nbsp; 嚴選香氛 ,&nbsp; 香氛推薦 ,&nbsp; 精油推薦 ,&nbsp; 室內香水 ,&nbsp; 香水 ,&nbsp; 精油 ,&nbsp; 擴香 ,&nbsp; 室內擴香 ,&nbsp; 擴香蠟燭 ,&nbsp; 香水蠟燭 ,&nbsp; 婚攝 ,&nbsp; 婚攝婚紗 ,&nbsp; 自助婚紗 ,&nbsp; 美式婚禮攝影師 ,&nbsp; 婚攝美式 ,&nbsp; 婚禮攝影 ,&nbsp; 婚禮紀錄 ,&nbsp; 婚攝推薦 ,&nbsp; 美式婚攝 ,&nbsp; 美式婚禮攝影 ,&nbsp; 網站設計 ,&nbsp; 網頁設計 ,&nbsp; 響應式網頁設計 ,&nbsp; SEO最佳化 ,&nbsp; SEO搜尋引擎最佳化 ,&nbsp; 血壓量測 ,&nbsp; 腕式血壓計 ,&nbsp; 全自動手臂式血壓計 ,&nbsp; 心房顫動偵測 ,&nbsp; 體溫計 ,&nbsp; 耳溫槍 ,&nbsp; 額溫槍 ,&nbsp; 熱敷墊 ,&nbsp; 電毯 ,&nbsp; 中風 ,&nbsp; 高血壓 ,&nbsp; 血壓計 ,&nbsp; 血壓計推薦 ,&nbsp; 血壓計品牌 ,&nbsp; 歐姆龍 ,&nbsp; 百靈 ,&nbsp; 台南親子寫真 ,&nbsp; 台中親子寫真 ,&nbsp; 台北親子寫真 ,&nbsp; 高雄親子寫真 ,&nbsp; 台南兒童寫真 ,&nbsp; 台中兒童寫真 ,&nbsp; 台北兒童寫真 ,&nbsp; 高雄兒童寫真 ,&nbsp; 台南親子寫真推薦 ,&nbsp; 台中親子寫真推薦 ,&nbsp; 高雄親子寫真推薦 ,&nbsp; 台北親子寫真推薦 ,&nbsp; 台南家庭寫真 ,&nbsp; 台中家庭寫真 ,&nbsp; 高雄家庭寫真 ,&nbsp; 台北家庭寫真 ,&nbsp; 台南全家福 ,&nbsp; 台中全家福 ,&nbsp; 高雄全家福 ,&nbsp; 台北全家福 ,&nbsp; Milk and Honey Studio 美式婚禮婚紗攝影團隊 ,&nbsp; Milk and Honey Studio 美式婚攝 ,&nbsp; 婚攝 ,&nbsp; 婚禮攝影 ,&nbsp; 婚紗攝影 ,&nbsp; 婚攝推薦 ,&nbsp; 美式婚禮攝影 ,&nbsp; 美式婚紗攝影 ,&nbsp; 自助婚紗 ,&nbsp; 孕婦寫真 ,&nbsp; 親子寫真 ,&nbsp; 家庭寫真 ,&nbsp; 美式風格婚紗攝影 ,&nbsp; 美式風格婚禮攝影 ,&nbsp; 台北美式婚禮攝影推薦 ,&nbsp; 台中美式婚禮攝影推薦 ,&nbsp; 美式婚攝推薦 ,&nbsp; 美式婚禮婚紗攝影團隊 ,&nbsp; 美式婚攝 ,&nbsp; 美式婚攝第一品牌 ,&nbsp; PTT美式風格婚攝 ,&nbsp; 新秘 ,&nbsp; 新娘秘書 ,&nbsp; 新娘造型 ,&nbsp; 高雄新秘推薦 ,&nbsp; 台北新秘推薦 ,&nbsp; 新秘Yuki ,&nbsp; 白色夢幻新秘Yuki ,&nbsp; 新娘秘書Yuki ,&nbsp; 根尖手術 ,&nbsp; 根管治療 ,&nbsp; 牙齒再植手術 ,&nbsp; 顯微根管 ,&nbsp; 鈣化根管治療 ,&nbsp; 再生性根管治療 ,&nbsp; 牙根黑影與膿包治療 ,&nbsp; 高雄根管治療 ,&nbsp; 高雄牙齒醫師 ,&nbsp; 高雄牙齒 ,&nbsp; 高雄顯微根管醫師 ,&nbsp; 美白牙齒 ,&nbsp; 婚禮顧問 ,&nbsp; 婚顧 ,&nbsp; 婚禮企劃 ,&nbsp; 婚禮主持 ,&nbsp; 雙語婚禮主持 ,&nbsp; 英文婚禮主持 ,&nbsp; Wedding mc ,&nbsp; Wedding Planner ,&nbsp; Bilingual Wedding ,&nbsp; Wedding mc in Taiwan ,&nbsp; Wedding mc in Taipei ,&nbsp; Wedding Planner in Taiwan ,&nbsp; Wedding Planner in Taipei ,&nbsp; Bilingual Wedding mc in Taiwan ,&nbsp; Bilingual Wedding mc in Taipei ,&nbsp; 婚禮顧問推薦 ,&nbsp; 婚禮企劃推薦 ,&nbsp; 禮儀公司 ,&nbsp; 葬儀社 ,&nbsp; 生命禮儀 ,&nbsp; 禮儀服務 ,&nbsp; 殯葬服務 ,&nbsp; 殯葬禮儀 ,&nbsp; 屏東禮儀公司 ,&nbsp; 屏東禮儀社 ,&nbsp; 屏東葬儀社 ,&nbsp; 屏東生命禮儀 ,&nbsp; 屏東禮儀服務 ,&nbsp; 屏東殯葬服務 ,&nbsp; 高雄禮儀公司 ,&nbsp; 高雄葬儀社 ,&nbsp; 高雄生命禮儀 ,&nbsp; 高雄禮儀服務 ,&nbsp; 高雄殯葬服務 ,&nbsp; 中式禮儀服務 ,&nbsp; 西式禮儀服務 ,&nbsp; 寵物氧氣機 ,&nbsp; PetO2 寵物氧氣機 ,&nbsp; 寵物製氧機 ,&nbsp; 寵物專用氧氣機 ,&nbsp; 狗用氧氣機 ,&nbsp; 貓用氧氣機 ,&nbsp; 犬貓氧氣機 ,&nbsp; 室內香氛 ,&nbsp; 居家香氛 ,&nbsp; 房間香氛 ,&nbsp; 空間香氛 ,&nbsp; 香氛蠟燭 ,&nbsp; 香氛精油 ,&nbsp; 居家香精 ,&nbsp; 精油香氛 ,&nbsp; 居家香氛擴香 ,&nbsp; 香氛蠟燭推薦 ,&nbsp; 房間香氛推薦 ,&nbsp; 香氛品牌推薦 ,&nbsp; 嚴選香氛 ,&nbsp; 香氛推薦 ,&nbsp; 精油推薦 ,&nbsp; 精油 ,&nbsp; 香氛 ,&nbsp; 婚禮顧問 ,&nbsp; 婚禮企劃 ,&nbsp; 婚禮規劃 ,&nbsp; 婚禮主持 ,&nbsp; 抓周企劃 ,&nbsp; 慶生派對企劃 ,&nbsp; 尾牙春酒企劃 ,&nbsp; 文定儀式規劃 ,&nbsp; 迎娶儀式規劃 ,&nbsp; 結婚儀式規劃 ,&nbsp; 台北婚禮顧問 ,&nbsp; 新北婚禮顧問 ,&nbsp; IoT資安 ,&nbsp; 303645 ,&nbsp; RED Cybersecurity ,&nbsp; 18031 ,&nbsp; an ninh mạng ,&nbsp; 木地板 ,&nbsp; 窗簾 ,&nbsp; 壁紙 ,&nbsp; 台南室內設計推薦ptt ,&nbsp; 台南室內裝潢公司 ,&nbsp; 台南老屋翻新 ,&nbsp; 台南統包推薦 ,&nbsp; 台南老屋改建 ,&nbsp; 台南室內設計推薦 ,&nbsp; 台南室內設計推薦 ,&nbsp; 室內設計推薦 ,&nbsp; 室內設計 ,&nbsp; 室內裝潢 ,&nbsp; 現代簡約風設計 ,&nbsp; 寵物保健 ,&nbsp; 寵物關節 ,&nbsp; 貓咪保健 ,&nbsp; 狗狗保健 ,&nbsp; 寵物腸胃 ,&nbsp; 寵物皮膚保健 Dr. Shou-De Lin is Appier’s Chief Machine Learning (ML) Scientist since February 2020 with 20+ years of experience in AI,machine learning, data mining and natural language processing. Prior to joining Appier, he served as a full-time professor at the National Taiwan University (NTU) Department of Computer Science and Information Engineering. Dr. Lin is the recipien",
-          "publishedAt": "Thu, 05 Nov 2026 00:00:00 GMT",
-          "ts": 1793836800000,
-          "tavilyScore": 0.5507568,
-          "summary": "电话： +886-2-3366-9558 地址：No.。",
-          "judgement": {
-            "frontier": 6,
-            "depth": 6,
-            "reach": 3,
-            "total": 5.8007568
-          },
+          "title": "抓取失败：arXiv cs.AI",
+          "titleZh": "抓取失败：arXiv cs.人工智能",
+          "source": "arXiv cs.AI",
+          "link": "https://export.arxiv.org/rss/cs.AI",
+          "rawSummary": "",
+          "summary": "无法获取 https://export.arxiv.org/rss/cs.AI（Status code 403）",
+          "publishedAt": "",
+          "ts": 0,
+          "error": true,
           "tags": [
-            "人工智能",
-            "科研进展"
-          ],
-          "score": 5.8007568
+            "抓取异常"
+          ]
+        },
+        {
+          "title": "抓取失败：arXiv cs.CL",
+          "titleZh": "抓取失败：arXiv cs.CL",
+          "source": "arXiv cs.CL",
+          "link": "https://export.arxiv.org/rss/cs.CL",
+          "rawSummary": "",
+          "summary": "无法获取 https://export.arxiv.org/rss/cs.CL（Status code 403）",
+          "publishedAt": "",
+          "ts": 0,
+          "error": true,
+          "tags": [
+            "抓取异常"
+          ]
+        },
+        {
+          "title": "抓取失败：arXiv cs.LG",
+          "titleZh": "抓取失败：arXiv cs.LG",
+          "source": "arXiv cs.LG",
+          "link": "https://export.arxiv.org/rss/cs.LG",
+          "rawSummary": "",
+          "summary": "无法获取 https://export.arxiv.org/rss/cs.LG（Status code 403）",
+          "publishedAt": "",
+          "ts": 0,
+          "error": true,
+          "tags": [
+            "抓取异常"
+          ]
+        },
+        {
+          "title": "抓取失败：arXiv q-bio.NC",
+          "titleZh": "抓取失败：arXiv q",
+          "source": "arXiv q-bio.NC",
+          "link": "https://export.arxiv.org/rss/q-bio.NC",
+          "rawSummary": "",
+          "summary": "无法获取 https://export.arxiv.org/rss/q-bio.NC（Status code 403）",
+          "publishedAt": "",
+          "ts": 0,
+          "error": true,
+          "tags": [
+            "抓取异常"
+          ]
+        },
+        {
+          "title": "抓取失败：arXiv q-bio.BM",
+          "titleZh": "抓取失败：arXiv q",
+          "source": "arXiv q-bio.BM",
+          "link": "https://export.arxiv.org/rss/q-bio.BM",
+          "rawSummary": "",
+          "summary": "无法获取 https://export.arxiv.org/rss/q-bio.BM（Status code 403）",
+          "publishedAt": "",
+          "ts": 0,
+          "error": true,
+          "tags": [
+            "抓取异常"
+          ]
+        },
+        {
+          "title": "抓取失败：arXiv q-bio.GN",
+          "titleZh": "抓取失败：arXiv q",
+          "source": "arXiv q-bio.GN",
+          "link": "https://export.arxiv.org/rss/q-bio.GN",
+          "rawSummary": "",
+          "summary": "无法获取 https://export.arxiv.org/rss/q-bio.GN（Status code 403）",
+          "publishedAt": "",
+          "ts": 0,
+          "error": true,
+          "tags": [
+            "抓取异常"
+          ]
         }
       ]
     },
@@ -63,7 +139,7 @@
       "zhName": "技术趋势",
       "description": "Tech & biotech company moves, market changes and funding trends",
       "zhDescription": "科技/生物医疗公司动向、市场变化与投融资趋势",
-      "updatedAt": 1796500763612,
+      "updatedAt": 1796537839429,
       "items": [
         {
           "title": "抓取失败：TechCrunch Startups",
