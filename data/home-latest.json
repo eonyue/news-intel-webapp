@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T01:28:34.094Z",
+  "generatedAt": "2026-12-08T15:14:05.706Z",
   "categories": [
     {
       "id": "media",
@@ -7,7 +7,7 @@
       "zhName": "媒体头条",
       "description": "Broad-reach media coverage around AI, neuroscience, life science and technology",
       "zhDescription": "AI / 神经科学 / 生命科学 / 技术主流媒体报道",
-      "updatedAt": 1796693293031,
+      "updatedAt": 1796742827680,
       "items": [
         {
           "title": "抓取失败：TechCrunch",
@@ -31,15 +31,15 @@
       "zhName": "研究速递",
       "description": "Research-heavy updates from journals, labs, and arXiv",
       "zhDescription": "科研导向更新（含 arXiv）",
-      "updatedAt": 1796693306764,
+      "updatedAt": 1796742837892,
       "items": [
         {
-          "title": "抓取失败：arXiv q-bio.NC",
-          "titleZh": "抓取失败：arXiv q",
-          "source": "arXiv q-bio.NC",
-          "link": "https://export.arxiv.org/rss/q-bio.NC",
+          "title": "抓取失败：arXiv cs.CL",
+          "titleZh": "抓取失败：arXiv cs.CL",
+          "source": "arXiv cs.CL",
+          "link": "https://export.arxiv.org/rss/cs.CL",
           "rawSummary": "",
-          "summary": "无法获取 https://export.arxiv.org/rss/q-bio.NC（Status code 403）",
+          "summary": "无法获取 https://export.arxiv.org/rss/cs.CL（Status code 403）",
           "publishedAt": "",
           "ts": 0,
           "error": true,
@@ -48,12 +48,12 @@
           ]
         },
         {
-          "title": "抓取失败：Nature Neuroscience",
-          "titleZh": "抓取失败：Nature Neuroscience",
-          "source": "Nature Neuroscience",
-          "link": "https://www.nature.com/neuro.rss",
+          "title": "抓取失败：arXiv q-bio.NC",
+          "titleZh": "抓取失败：arXiv q",
+          "source": "arXiv q-bio.NC",
+          "link": "https://export.arxiv.org/rss/q-bio.NC",
           "rawSummary": "",
-          "summary": "无法获取 https://www.nature.com/neuro.rss（Status code 406）",
+          "summary": "无法获取 https://export.arxiv.org/rss/q-bio.NC（Status code 403）",
           "publishedAt": "",
           "ts": 0,
           "error": true,
@@ -125,7 +125,7 @@
       "zhName": "技术趋势",
       "description": "Tech & biotech company moves, market changes and funding trends",
       "zhDescription": "科技/生物医疗公司动向、市场变化与投融资趋势",
-      "updatedAt": 1796693314094,
+      "updatedAt": 1796742845705,
       "items": [
         {
           "title": "抓取失败：TechCrunch Startups",
