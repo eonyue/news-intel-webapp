@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T02:33:42.736Z",
+  "generatedAt": "2026-12-10T19:18:59.943Z",
   "categories": [
     {
       "id": "media",
@@ -7,7 +7,7 @@
       "zhName": "媒体头条",
       "description": "Broad-reach media coverage around AI, neuroscience, life science and technology",
       "zhDescription": "AI / 神经科学 / 生命科学 / 技术主流媒体报道",
-      "updatedAt": 1796870002140,
+      "updatedAt": 1796930316075,
       "items": [
         {
           "title": "抓取失败：TechCrunch",
@@ -31,8 +31,22 @@
       "zhName": "研究速递",
       "description": "Research-heavy updates from journals, labs, and arXiv",
       "zhDescription": "科研导向更新（含 arXiv）",
-      "updatedAt": 1796870016194,
+      "updatedAt": 1796930331827,
       "items": [
+        {
+          "title": "抓取失败：arXiv q-bio.NC",
+          "titleZh": "抓取失败：arXiv q",
+          "source": "arXiv q-bio.NC",
+          "link": "https://export.arxiv.org/rss/q-bio.NC",
+          "rawSummary": "",
+          "summary": "无法获取 https://export.arxiv.org/rss/q-bio.NC（Status code 403）",
+          "publishedAt": "",
+          "ts": 0,
+          "error": true,
+          "tags": [
+            "抓取异常"
+          ]
+        },
         {
           "title": "抓取失败：arXiv q-bio.BM",
           "titleZh": "抓取失败：arXiv q",
@@ -111,7 +125,7 @@
       "zhName": "技术趋势",
       "description": "Tech & biotech company moves, market changes and funding trends",
       "zhDescription": "科技/生物医疗公司动向、市场变化与投融资趋势",
-      "updatedAt": 1796870022736,
+      "updatedAt": 1796930339943,
       "items": [
         {
           "title": "抓取失败：TechCrunch Startups",
