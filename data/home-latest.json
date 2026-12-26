@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T18:26:18.731Z",
+  "generatedAt": "2026-12-26T04:56:23.679Z",
   "categories": [
     {
       "id": "media",
@@ -7,7 +7,7 @@
       "zhName": "媒体头条",
       "description": "Broad-reach media coverage around AI, neuroscience, life science and technology",
       "zhDescription": "AI / 神经科学 / 生命科学 / 技术主流媒体报道",
-      "updatedAt": 1798223159387,
+      "updatedAt": 1798260965370,
       "items": [
         {
           "title": "抓取失败：TechCrunch",
@@ -31,7 +31,7 @@
       "zhName": "研究速递",
       "description": "Research-heavy updates from journals, labs, and arXiv",
       "zhDescription": "科研导向更新（含 arXiv）",
-      "updatedAt": 1798223170835,
+      "updatedAt": 1798260975637,
       "items": [
         {
           "title": "カンファレンスランク 2022年版（AI/機械学習/コンピュータビジョン/ロボティクス/自然言語処理/音声認識・合成領域） | ResearchPort [リサーチポート]",
@@ -41,20 +41,20 @@
           "rawSummary": "# ■分野横断 – カンファレンスランクTop100（2021, 2022） さて、表１の結果を見てみましょう。 堂々の１位は、昨年と変わらず、皆さんもよくご存知のNature誌でした。3位のScience誌も変わらずランクインしておりました。 そしてAI関連分野トップは、4位にランクインしたコンピュータビジョン分野の国際会議CVPR（参照：「CVPR2022」トップカンファレンス定点観測 vol.3）です。これも順位は変わらずですが、昨年に比べ3位との差が縮まっています。同じく9位にICLRが来ており、昨年の10位から1つ上がっています。そして、10位にNeurIPS（参照：「NeurIPS」トップカンファレンス定点観測 vol.2）、17位にICCV（隔年開催）、19位にICML（参照：「ICML2022」トップカンファレンス定点観測 vol.4）、32位にはIEEE access 、40位にECCV（隔年開催、参照：「ECCV2022」トップカンファレンス定点観測 vol.7）、44位にAAAI、というようにAI関連分野の有力会議が50位以内に多くランクインしています。なお、その下も53位ACL、57位IEEE論文誌のPAMI、80位にEMNLPがランクインしています。 [...] 全体的に論文数が増えたのか指標の数値が上がっていますが、AI分野が学術誌全体の中で着実に成長を続けている様子が読み取れます。 | As of 2021/10/1 | As of 2022/11/1 | | | | | | |---|---|---|---|---|---|---| | rank | Conference | h5-index | h5-median | Conference | h5-index | h5-median | | 1 | Nature | 414 | 607 | Nature | 444 | 667 | | 2 | The New England Journal of Medicine | 410 | 704 | The New England Journal of Medicine | 432 | 780 | | 3 | Science | 391 | 564 | Science | 401 | 614 | | 4 | IEEE/CVF Conference on Computer Vision and Pattern Recognition | 356 | 583 | IEEE/CVF Conference on Computer Vision and Pattern Recognition | 389 | 627 | | 5 | The Lancet | 345 | 600 | The Lancet | 354 | 635 | | 6 | Advanced Materials | 294 | 406 | Advanced Materials | 312 | 418 | [...] | 7 | Cell | 288 | 459 | Nature Communications | 307 | 428 | | 8 | Nature Communications | 287 | 389 | Cell | 300 | 505 | | 9 | Chemical Reviews | 270 | 434 | International Conference on Learning Representations | 286 | 533 | | 10 | International Conference on Learning Representations | 253 | 470 | Neural Information Processing Systems | 278 | 436 | | 11 | JAMA | 253 | 446 | JAMA | 267 | 425 | | 12 | Neural Information Processing Systems | 245 | 422 | Chemical Reviews | 265 | 444 |",
           "publishedAt": "Tue, 31 Jan 2023 01:00:32 GMT",
           "ts": 1675126832000,
-          "tavilyScore": 0.7418797682104463,
+          "tavilyScore": 0.7387508307350183,
           "summary": "■跨学科——会议排名Top 100（2021、2022） 现在我们看一下表一的结果，毫无争议的第一名和去年一样，都是大家熟悉的《Nature》杂志。 排在第三位的《科学》杂志也保持在排名中。 AI相关领域最顶尖的是排名第4位的计算机视觉领域国际会议CVPR（参见：《CVPR2022》顶级会议定点观测第3卷）。",
           "judgement": {
             "frontier": 9,
             "depth": 8,
             "reach": 3,
-            "total": 7.911879768210446
+            "total": 7.908750830735018
           },
           "tags": [
             "人工智能",
             "科研进展",
             "材料科学"
           ],
-          "score": 7.911879768210446
+          "score": 7.908750830735018
         },
         {
           "title": "2026 北京智源大会",
@@ -64,13 +64,13 @@
           "rawSummary": "其主要研究方向为类脑人工智能、计算神经科学与计算复杂性理论。他的研究推动脉冲神经网络与储备池计算（流体计算）成为类脑人工智能领域的主流研究方向。近期，他与中国青年学者合作开展研究，探索大脑架构与算法能为高能效人工智能方案提供哪些新思路，以及如何借此实现持续学习，并让人工智能的决策具备场景感知能力与可解释性。 刘卫文 上海交通大学副教授 刘卫文，现任上海交通大学计算机学院副教授，博士生导师，曾任华为诺亚方舟主任研究员。2020年博士毕业于香港中文大学。主要研究方向包括大模型智能体、大语言模型、信息检索。已在国际顶级会议和期刊发表论文80余篇，研究成果产出专利12项，ESI高被引论文1篇，并荣获DLP-RecSys最佳论文奖、十大垂直领域大模型特等奖、华为2012总裁个人奖、创新先锋奖等奖项。所开发的ToolACE系列开源模型在大模型工具调用国际权威榜单BFCL中同量级排名第一，HuggingFace下载量突破60万，全球领先。长期担任ICLR、ICML、KDD等会议及期刊领域主席或审稿人。 李浩然 中国科学院自动化研究所副研究员 李浩然，中国科学院自动化研究所副研究员，硕士研究生导师，智源青年学者。主要研究方向为深度强化学习及其在具身系统中的应用，在IEEE TNNLS/TCYB/TSMCS等国际期刊和NeurIPS，ICLR，RSS，CVPR，ICRA，CoRL等国际会议上发表论文50余篇，承担和参与了国家自然科学基金青年项目、国家自然科学基金重大项目子课题、以及国家自然科学基金重点项目。在国内外多个机器人赛事中获得5项冠军、3项一等奖，获得北京市科学技术奖自然科学二等奖。 李子牛 香港中文大学博士 李子牛，香港中文大学博士，指导老师为罗智泉教授。 [...] 他的研究聚焦于大规模强化学习训练的效率与稳定性，已在 ICML、NeurIPS 等顶尖机器学习会议，以及 TPAMI、JASA 等期刊发表论文 20 余篇。此外，他的研究曾获得 NeurIPS FITML Workshop 最佳论文亚军、NeurIPS Spotlight、ICLR Oral 等认可，并在字节跳动、腾讯等工业界场景中落地应用。 徐树声 蚂蚁集团高级算法专家 & AReaL 项目算法负责人 徐树声，蚂蚁集团高级算法专家，AReaL 开源强化学习框架算法负责人。主导设计了 AReaL 的全异步 RL 训练架构，相比同步方案实现 2.77 倍训练加速；基于该框架已成功训练万亿参数级别的 Agent 模型，达到业界一流水平。项目开源以来获得 GitHub 5000+ Star。此前毕业于清华大学交叉信息研究院（博士）和电子工程系（本科），专注于大语言模型与强化学习研究，在 ICML、ICLR、NeurIPS、EMNLP 等国际顶级学术会议上发表论文十余篇，其中关于大模型 RLHF 的研究以第一作者身份被 ICML 2024 收录为 Oral 论文。本次演讲将分享 AReaL 在 Agentic RL 训练上的系统设计与实践经验。 张岳 西湖大学工学院副院长 张岳教授现任西湖大学工学院副院长、终身教授。他本科毕业于清华大学计算机科学专业，随后于牛津大学获得硕士及博士学位，并曾在剑桥大学从事博士后研究。在2018年加入西湖大学之前，他曾于2012年至2018年间在新加坡科技设计大学（SUTD）担任助理教授。 [...] 李霄霄 英属哥伦比亚大学副教授 李霄霄，现任加拿大英属哥伦比亚大学（UBC）电气与计算机工程系副教授、博士生导师，UBC Trusted and Efficient AI（TEA）Lab 负责人，加拿大 CIFAR AI 主席（AI Chair）、加拿大可信人工智能二级研究主席（Research Chair Tier II），Google 访问研究员。研究兴趣为可信高效人工智能方向，包括机器学习算法与基础模型的可信性与高效性、AI Agent 系统、人工智能与认知神经科学的交叉研究，致力于研发下一代可信 AI 系统以弥合 AI 研究与应用鸿沟。以第一 / 通讯作者在 ICLR、ICML、NeurIPS、CVPR、Nature Methods、IEEE TMI、MedIA 等国际顶刊顶会发表多篇论文，代表性工作有 FedBN、BrainGNN、FairMedFM、GMValuator 等，研究覆盖可信联邦学习、大语言模型训练评估、生成模型数据估值、时间序列预测等前沿方向。担任 NeurIPS 2024-2026、ICLR 2025 领域主席，Medical Image Analysis 期刊编委。 黄超 香港大学助理教授 黄超，现任香港大学助理教授、博士生导师。他的研究方向涵盖大型AI智能体（AI Agents）、大语言模型（LLMs）、及图机器学习（Graph Machine Learning），其研究成果在Google Scholar上被引用超过17,000次。",
           "publishedAt": "Fri, 15 Jul 2022 00:00:00 GMT",
           "ts": 1657843200000,
-          "tavilyScore": 0.8184960936743263,
+          "tavilyScore": 0.8168116149997999,
           "summary": "其主要研究方向为类脑人工智能、计算神经科学与计算复杂性理论。 他的研究推动脉冲神经网络与储备池计算（流体计算）成为类脑人工智能领域的主流研究方向。 近期，他与中国青年学者合作开展研究，探索大脑架构与算法能为高能效人工智能方案提供哪些新思路，以及如何借此实现持续学习，并让人工智能的决策具备场景感知能力与可解释性。",
           "judgement": {
             "frontier": 9,
             "depth": 8,
             "reach": 3,
-            "total": 7.988496093674327
+            "total": 7.9868116149998
           },
           "tags": [
             "人工智能",
@@ -80,7 +80,7 @@
             "科学发现",
             "技术"
           ],
-          "score": 7.988496093674327
+          "score": 7.9868116149998
         }
       ]
     },
@@ -90,7 +90,7 @@
       "zhName": "技术趋势",
       "description": "Tech & biotech company moves, market changes and funding trends",
       "zhDescription": "科技/生物医疗公司动向、市场变化与投融资趋势",
-      "updatedAt": 1798223178731,
+      "updatedAt": 1798260983679,
       "items": [
         {
           "title": "抓取失败：TechCrunch Startups",
