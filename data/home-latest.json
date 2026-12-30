@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T19:41:39.617Z",
+  "generatedAt": "2026-12-30T05:21:53.782Z",
   "categories": [
     {
       "id": "media",
@@ -7,7 +7,7 @@
       "zhName": "媒体头条",
       "description": "Broad-reach media coverage around AI, neuroscience, life science and technology",
       "zhDescription": "AI / 神经科学 / 生命科学 / 技术主流媒体报道",
-      "updatedAt": 1798573296842,
+      "updatedAt": 1798608108640,
       "items": [
         {
           "title": "抓取失败：TechCrunch",
@@ -31,7 +31,7 @@
       "zhName": "研究速递",
       "description": "Research-heavy updates from journals, labs, and arXiv",
       "zhDescription": "科研导向更新（含 arXiv）",
-      "updatedAt": 1798573298702,
+      "updatedAt": 1798608113082,
       "items": [
         {
           "title": "抓取失败：NeurIPS",
@@ -83,7 +83,7 @@
       "zhName": "技术趋势",
       "description": "Tech & biotech company moves, market changes and funding trends",
       "zhDescription": "科技/生物医疗公司动向、市场变化与投融资趋势",
-      "updatedAt": 1798573299616,
+      "updatedAt": 1798608113782,
       "items": [
         {
           "title": "抓取失败：TechCrunch Startups",
